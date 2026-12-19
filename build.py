@@ -33,14 +33,14 @@ CURATION_ENABLED = True
 #   image : 제품 이미지 주소 (https:// 로 시작). GitHub Actions에서 카카오 접속이 막히는 날이 있으니 직접 적는 것을 권장
 #   title : 제품 이름 (이미지 아래 글자로 표시)
 CURATION_TOP = dict(                       # 맨 위 광고
-    link="",
-    image="",
-    title="",
+    link="https://gift-link.kakao.com/c/4B9g3si0",
+    image="https://img1.kakaocdn.net/thumb/C375x375@2x.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20260901123606_371242c781ef4abe959176232c8becbf.png",
+    title="스위프클링 유선 이불 침구청소기 오아 진드기 쇼파 침대 카페트 매트리스 러그 집먼지 UV살균 청소기 결혼 집들이선물",
 )
 CURATION_BOTTOM = dict(                    # 맨 아래 광고
-    link="",
-    image="",
-    title="",
+    link="https://gift-link.kakao.com/c/9JWPz1BQ",
+    image="https://img1.kakaocdn.net/thumb/C375x375@2x.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20260909133036_675e208cee874db3867e0a72b6a3f0f3.jpg",
+    title="테리파머 [선물포장] 200g 10장 호텔수건 고중량 수건 선염 5장 세트 선물추천 수건선물세트 타올세트 타올 타월 신혼 이사",
 )
 
 # [큐레이션] 카카오 정책상 광고 밑에 반드시 넣어야 하는 안내 문구 (위/아래 광고 밑에 똑같이 들어갑니다)
