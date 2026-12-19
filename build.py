@@ -10,7 +10,7 @@ GT = chr(62)   # 닫는 꺾쇠
 SITE_TITLE = "오늘의 소상공인 뉴스"
 SITE_DESC = "소상공인 지원금·정책자금·비용·시장 변화·위기관리 관련 최신 뉴스 모음"
 # [미리보기] 링크 공유 시 대표 이미지 주소 (없으면 비워두세요)
-OG_IMAGE = "https://anderson9544.github.io/smallbiz-news/sosang.png"
+OG_IMAGE = "https://anderson9544.github.io/smallbiz-news/sosang2.png"
 
 # ==================== [애널리틱스] 구글 애널리틱스 설정 ====================
 # [애널리틱스] 측정 ID (G-로 시작). 비워두면 애널리틱스와 개인정보 안내가 자동으로 빠집니다.
